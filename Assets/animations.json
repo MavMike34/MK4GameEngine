@@ -1,0 +1,26 @@
+{
+    "Scorpion":[
+        {
+            "Animation_Name": "Scorpion_Idle",
+            "Frames": 179,
+            "Hitbox_Position": null,
+            "Hitbox_Start_Frame": 0,
+            "Hitbox_End_Frame": 0,
+            "Hurtbox":"Standing",
+            "Can_Loop": true,
+            "Speed" : 1.2,
+            "Frame_Length" : 0.02
+        },
+        {
+            "Animation_Name": "Scorpion_Walk",
+            "Frames": 69,
+            "Hitbox_Position": null,
+            "Hitbox_Start_Frame": 0,
+            "Hitbox_End_Frame": 0,
+            "Hurtbox":"Standing",
+            "Can_Loop": true,
+            "Speed" : 2,
+            "Frame_Length" : 0.02
+        }
+    ]
+}
