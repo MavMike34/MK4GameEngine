@@ -103,6 +103,10 @@ def main():
             test_character.position.x += 2 * delta_time
             test_character.change_anim_state(1)
 
+        #No movement left or right == idle animation.
+        if(glfw.get_key(window.window, glfw.KEY_D) != glfw.PRESS and glfw.get_key(window.window, glfw.KEY_A) != glfw.PRESS):
+            test_character.change_anim_state(0)
+
         #Camera Controls
         if glfw.get_key(window.window, glfw.KEY_UP) == glfw.PRESS:
             camera.position.z -= 10 * delta_time
